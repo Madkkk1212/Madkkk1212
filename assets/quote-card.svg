@@ -1,19 +1,13 @@
-<svg width="520" height="128" viewBox="0 0 520 128" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.75" y="0.75" width="518.5" height="126.5" rx="10" fill="#131926" stroke="#243047" stroke-width="1.5"/>
-  <rect x="0.75" y="18" width="3.5" height="92" rx="1.75" fill="url(#accent)"/>
-  <text x="26" y="48" fill="#67e8f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-style="italic" font-weight="500">
+<svg width="520" height="120" viewBox="0 0 520 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="518.5" height="118.5" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="18" y="24" width="2.5" height="72" rx="1.25" fill="#6e7681"/>
+  <text x="34" y="47" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-style="italic" font-weight="400">
     “Any fool can write code that a computer can understand.
   </text>
-  <text x="26" y="72" fill="#67e8f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-style="italic" font-weight="500">
+  <text x="34" y="70" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-style="italic" font-weight="400">
     Good programmers write code that humans can understand.”
   </text>
-  <text x="492" y="104" text-anchor="end" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">
+  <text x="494" y="98" text-anchor="end" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">
     — Martin Fowler
   </text>
-  <defs>
-    <linearGradient id="accent" x1="2.5" y1="18" x2="2.5" y2="110" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#38bdf8"/>
-      <stop offset="1" stop-color="#818cf8"/>
-    </linearGradient>
-  </defs>
 </svg>
