@@ -1,0 +1,18 @@
+<svg width="1200" height="18" viewBox="0 0 1200 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="8" width="1200" height="2" rx="1" fill="url(#lineGrad)" />
+  <rect x="594" y="3" width="12" height="12" rx="2" transform="rotate(45 600 9)" fill="#111623" stroke="url(#nodeGrad)" stroke-width="1.8" />
+  <circle cx="600" cy="9" r="2.2" fill="#38bdf8" />
+  <defs>
+    <linearGradient id="lineGrad" x1="0" y1="9" x2="1200" y2="9" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="0.22" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="0.5" stop-color="#a78bfa" stop-opacity="0.95" />
+      <stop offset="0.78" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="nodeGrad" x1="594" y1="3" x2="606" y2="15" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38bdf8" />
+      <stop offset="1" stop-color="#bf91f3" />
+    </linearGradient>
+  </defs>
+</svg>

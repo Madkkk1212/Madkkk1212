@@ -2,6 +2,14 @@
   <img src="./assets/banner.png" alt="Muhammad Afif — Flutter & Full-Stack Web Developer" width="100%" />
 </p>
 
+<p align="center">
+  <img src="./assets/typing.svg" alt="Animated developer terminal headline" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
 ### 🎯 About Me
 
 <table>
@@ -38,7 +46,9 @@ const afif = {
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ### 🌐 Connect With Me
 
@@ -46,21 +56,53 @@ const afif = {
   <a href="https://portofolio-madk.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
+  <a href="https://giftbucket.web.id" target="_blank">
+    <img src="https://img.shields.io/badge/GIFTBUCKET-EC4899?style=for-the-badge&logo=sparkles&logoColor=white" alt="GiftBucket" />
+  </a>
   <a href="https://www.linkedin.com/in/muhammad-afif-dzaki-khairullah-94bbbb374/" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:madk1212@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://giftbucket.web.id" target="_blank">
-    <img src="https://img.shields.io/badge/GIFTBUCKET-EC4899?style=for-the-badge&logo=sparkles&logoColor=white" alt="GiftBucket" />
-  </a>
   <a href="https://sagara-tech.id" target="_blank">
     <img src="https://img.shields.io/badge/LPK_SAGARA-7C3AED?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="LPK Sagara Live" />
   </a>
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
+
+### 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://giftbucket.web.id" target="_blank">
+    <img src="./assets/card-giftbucket.png" alt="GiftBucket — Interactive Digital Bouquet & Gift Studio" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://sagara-tech.id" target="_blank">
+    <img src="./assets/card-sagara.png" alt="Sistem LMS — LPK Sagara" width="49%" />
+  </a>
+  <a href="https://sagaranihongo.id" target="_blank">
+    <img src="./assets/card-nihongo.png" alt="Sagara Nihongo — Language Institution Website" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Madkkk1212/uangly" target="_blank">
+    <img src="./assets/card-uangly.png" alt="Uangly — Personal Finance Flutter App" width="49%" />
+  </a>
+  <a href="https://portofolio-madk.vercel.app" target="_blank">
+    <img src="./assets/card-smarttebo.png" alt="Smart Tebo Mobile — KOMINFO Kab. Tebo" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ### 🛠️ Tech Stack
 
@@ -78,45 +120,9 @@ const afif = {
   <img src="https://img.shields.io/badge/TECHNICAL_SEO-4285F4?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="Technical SEO" />
 </p>
 
----
-
-### 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <strong>💐 <a href="https://giftbucket.web.id">GiftBucket — Interactive Digital Bouquet &amp; Gift Studio</a></strong> <code>LIVE PRODUCT</code><br />
-      <sub>Next.js • TypeScript • Interactive Canvas / Studio • QR &amp; Link Sharing</sub><br />
-      Indonesian virtual bouquet builder &amp; personalized digital gift platform featuring a DIY interactive flower studio, 20+ animated greeting templates, custom background music, photo galleries, HD export, and shareable links/QR codes.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🎓 <a href="https://sagara-tech.id">Sistem LMS — LPK Sagara</a></strong><br />
-      <sub>Next.js • TypeScript • Supabase</sub><br />
-      Production web learning platform with course modules, online exams, user auth/storage, and an admin dashboard.
-    </td>
-    <td width="50%" valign="top">
-      <strong>🌐 <a href="https://sagaranihongo.id">Sagara Nihongo — Business Profile</a></strong><br />
-      <sub>Next.js • Supabase • Technical SEO</sub><br />
-      Responsive language-institution website integrated with Supabase and indexed via Google Search Console.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>💰 <a href="https://github.com/Madkkk1212/uangly">Uangly — Personal Finance App</a></strong><br />
-      <sub>Flutter • Dart • Supabase • fl_chart</sub><br />
-      Mobile income/expense tracker with full CRUD, per-user session data isolation, and financial chart summaries.
-    </td>
-    <td width="50%" valign="top">
-      <strong>📊 Smart Tebo (KOMINFO Kab. Tebo)</strong><br />
-      <sub>Flutter • Dart • Laravel REST API</sub><br />
-      Government mobile frontend serving dynamic regional statistics, annual reports, and multi-level comparison tables.
-    </td>
-  </tr>
-</table>
-
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ### 📊 GitHub Analytics
 
@@ -138,7 +144,9 @@ const afif = {
   <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top Languages by Commit" width="49%" />
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ### 🐍 Contribution Activity
 
