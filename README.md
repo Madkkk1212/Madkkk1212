@@ -15,9 +15,9 @@ const afif = {
   location: "Jambi, Indonesia 🇮🇩 (UTC+7)",
   experience: "Ex-Programmer @ KOMINFO Tebo (2 yrs)",
   building: [
+    "GiftBucket — Digital Bouquet Studio (giftbucket.web.id)",
     "Production Web Apps (Next.js + Supabase)",
     "Cross-Platform Mobile Apps (Flutter)",
-    "REST API Integrations & Admin Dashboards",
   ],
   tech: {
     mobile: ["Flutter", "Dart", "Android APK"],
@@ -52,8 +52,11 @@ const afif = {
   <a href="mailto:madk1212@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
+  <a href="https://giftbucket.web.id" target="_blank">
+    <img src="https://img.shields.io/badge/GIFTBUCKET-EC4899?style=for-the-badge&logo=sparkles&logoColor=white" alt="GiftBucket" />
+  </a>
   <a href="https://sagara-tech.id" target="_blank">
-    <img src="https://img.shields.io/badge/LPK_SAGARA_LIVE-7C3AED?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="LPK Sagara Live" />
+    <img src="https://img.shields.io/badge/LPK_SAGARA-7C3AED?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="LPK Sagara Live" />
   </a>
 </p>
 
@@ -80,6 +83,13 @@ const afif = {
 ### 🚀 Featured Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong>💐 <a href="https://giftbucket.web.id">GiftBucket — Interactive Digital Bouquet &amp; Gift Studio</a></strong> <code>LIVE PRODUCT</code><br />
+      <sub>Next.js • TypeScript • Interactive Canvas / Studio • QR &amp; Link Sharing</sub><br />
+      Indonesian virtual bouquet builder &amp; personalized digital gift platform featuring a DIY interactive flower studio, 20+ animated greeting templates, custom background music, photo galleries, HD export, and shareable links/QR codes.
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>🎓 <a href="https://sagara-tech.id">Sistem LMS — LPK Sagara</a></strong><br />
